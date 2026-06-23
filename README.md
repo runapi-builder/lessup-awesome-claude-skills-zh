@@ -188,6 +188,7 @@ Skills 不是 MCP 服务器，也不是工具。MCP 定义智能体如何连接�
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) - 获取 YouTube 视频字幕并准备摘要。
 - [swiftui-design-skill](https://github.com/wholiver/swiftui-design-skill) - SwiftUI 前端设计 skill — 反 AI Slop 六条铁律、设计方向顾问、品牌资产协议、五维评审。支持 Claude Code / Cursor / Codex / OpenCode 等全部 AI agent 平台。 *作者 [@wholiver](https://github.com/wholiver)*
 - [Pixelbin-Media-Generation](https://github.com/anandpareek-hub/pixelbin-claude-skill) - 使用 85+ API 组合生成和编辑图像与视频,构建视觉吸引力强的网页页面
+- [RunAPI CLI Skill](https://github.com/runapi-ai/cli-skill) - 让 Claude Code、Codex 等智能体通过 RunAPI CLI 调用图片、视频、音乐、语音和 LLM 等模型 API 任务。*作者 [@runapi-ai](https://github.com/runapi-ai)*
 
 ### 生产力与组织
 
